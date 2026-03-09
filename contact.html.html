@@ -1,0 +1,203 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Page</title>
+
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f4f4f4;
+      margin: 0;
+      padding: 0;
+    }
+
+    .container {
+      width: 50%;
+      margin: 50px auto;
+      background: white;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+      text-align: center;
+    }
+
+    .details {
+      background: #e9f5ff;
+      padding: 15px;
+      border-radius: 8px;
+      margin-bottom: 20px;
+    }
+
+    button {
+      padding: 10px 20px;
+      margin: 10px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .yes {
+      background: #28a745;
+      color: white;
+    }
+
+    .no {
+      background: #dc3545;
+      color: white;
+    }
+
+    form {
+      display: none;
+      margin-top: 20px;
+      text-align: center;
+    }
+
+    label {
+      display: none;
+      margin-top: 10px;
+    }
+
+    input, textarea {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+
+    .submit {
+      margin-top: 15px;
+      width: 100%;
+      background: #28a745;
+      color: white;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    <h1>Contact Us</h1>
+
+    <div class="details">
+      <h2>Founder's Details</h2>
+      <p><strong>Name:</strong> LUCY WANJIKU MICHENI</p>
+      <p><strong>Email:</strong> lucywanjiku@gmail.com</p>
+      <p><strong>Phone:</strong> +254 715734125</p>
+      <p><strong>Location:</strong> :CHUKA,KENYA</p>
+    </div>
+
+    <p>MESSAGE US</p>
+        <style>
+           body {
+  text-align: center;
+     }
+    </style>
+
+<button class="yes" onclick="showForm()">Yes</button>
+<button class="no" onclick="alert('No problem! Feel free to come back anytime.')">No</button>
+
+<form id="messageForm" action="#" method="post">
+  
+       <style>
+           body {
+  text-align: left;
+     }
+    </style>
+  <label for="name">Your Name:</label>
+  <input type="text" id="name" name="name" required>
+
+     <style>
+           body {
+  text-align: left;
+     }
+    </style>
+  <label for="email">Your Email:</label>
+  <input type="email" id="email" name="email" required>
+
+  <label for="message">Your Message:</label>
+  <textarea id="message" name="message" rows="5" required></textarea>
+
+  <button type="submit" class="submit">Send Message</button>
+</form>
+
+<style>
+  #messageForm {
+    display: none;
+  }
+
+  label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+  }
+
+  input, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+  }
+
+  .submit {
+    margin-top: 15px;
+    padding: 10px 25px;
+  }
+</style>
+
+<script>
+  function showForm() {
+    document.getElementById('messageForm').style.display = 'block';
+  }
+</script>
+
+</body>
+
+<head>
+    <title>Moving Text Example</title>
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            overflow: hidden;
+        }
+
+        .moving-text {
+            position: absolute;
+            top: 50%;
+            font-size: 30px;
+            font-weight: bold;
+            white-space: nowrap;
+            animation: slide 8s linear infinite;
+        }
+
+        @keyframes slide {
+            from {
+                left: -100%;
+            }
+            to {
+                left: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="moving-text">
+        WELCOME TO MY WEBSITE 
+    </div>
+  <title>Back Button </title>
+</head>
+<body>
+
+  <h2>done?</h2>
+  <p></p>
+
+  <button onclick="history.back()">⬅ BACK</button>
+
+</body>
+</html>
